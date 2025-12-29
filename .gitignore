@@ -1,0 +1,14 @@
+*.pyc
+*.npy
+*.pth
+
+.idea/
+__pycache__/
+*.egg-info/
+build/
+*.so
+
+data/
+work_dirs/
+runs/
+exps/
